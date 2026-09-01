@@ -10,11 +10,7 @@ function formatPrice(price) {
 
 export default function BookCard({ book }) {
   return (
-    <article
-      className={`${styles.card} ${
-        !book.available ? styles.unavailable : ""
-      }`}
-    >
+    <article className={styles.card}>
       <div className={styles.imageWrapper}>
         {book.image ? (
           <Image
@@ -29,25 +25,22 @@ export default function BookCard({ book }) {
             <span>Foto do livro</span>
           </div>
         )}
-
-        {!book.available && (
-          <span className={styles.status}>Vendido</span>
-        )}
       </div>
 
       <div className={styles.content}>
         <h3>{book.title}</h3>
+
         {book.author && (
-            <p className={styles.author}>{book.author}</p>
-          )}
+          <p className={styles.author}>{book.author}</p>
+        )}
 
-          {typeof book.price === "number" && (
-            <p className={styles.price}>{formatPrice(book.price)}</p>
-          )}
+        {typeof book.price === "number" && (
+          <p className={styles.price}>{formatPrice(book.price)}</p>
+        )}
 
-          {book.notes && (
-            <p className={styles.notes}>{book.notes}</p>
-          )}
+        {book.notes && (
+          <p className={styles.notes}>{book.notes}</p>
+        )}
       </div>
     </article>
   );

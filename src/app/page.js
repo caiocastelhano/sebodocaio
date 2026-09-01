@@ -83,9 +83,11 @@ export default function Home() {
               </div>
 
               <div className={styles.bookList}>
-                {books.map((book) => (
-                  <BookCard book={book} key={book.id} />
-                ))}
+                {books
+                  .filter((book) => book.available)
+                  .map((book) => (
+                    <BookCard book={book} key={book.id} />
+                  ))}
               </div>
             </section>
           ))}
