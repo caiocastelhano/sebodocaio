@@ -1,6 +1,26 @@
+import BookCard from "@/components/BookCard/BookCard";
+import { artsBooks } from "@/data/books/artsBooks";
+import { fictionBooks } from "@/data/books/fictionBooks";
+import { nonFictionBooks } from "@/data/books/nonFictionBooks";
 import styles from "./page.module.css";
 
-const categories = ["Ficção", "Não ficção", "Artes"];
+const categories = [
+  {
+    id: "ficcao",
+    title: "Ficção",
+    books: fictionBooks,
+  },
+  {
+    id: "nao-ficcao",
+    title: "Não ficção",
+    books: nonFictionBooks,
+  },
+  {
+    id: "artes",
+    title: "Artes",
+    books: artsBooks,
+  },
+];
 
 export default function Home() {
   return (
@@ -29,14 +49,20 @@ export default function Home() {
 
       <section className={styles.catalog}>
         <div className={styles.container}>
-          {categories.map((category) => (
-            <section className={styles.category} key={category}>
+          {categories.map(({ id, title, books }) => (
+            <section
+              className={styles.category}
+              aria-labelledby={`category-${id}`}
+              key={id}
+            >
               <div className={styles.categoryHeader}>
-                <h2>{category}</h2>
+                <h2 id={`category-${id}`}>{title}</h2>
               </div>
 
-              <div className={styles.placeholder}>
-                Os livros desta categoria aparecerão aqui.
+              <div className={styles.bookList}>
+                {books.map((book) => (
+                  <BookCard book={book} key={book.id} />
+                ))}
               </div>
             </section>
           ))}
