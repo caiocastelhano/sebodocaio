@@ -11,7 +11,7 @@ const categories = [
     id: "artes-literatura",
     title: "Artes e literatura",
     description:
-      "Poesia, cinema, teatro, música, artes visuais e crítica cultural.",
+      "Cinema, teatro, poesia, música, artes visuais e crítica cultural.",
     books: artsAndLiteratureBooks,
   },
   {
@@ -25,14 +25,14 @@ const categories = [
     id: "nao-ficcao",
     title: "Não ficção",
     description:
-      "Biografias, memórias, reportagens, ensaios e jornalismo literário.",
+      "Memórias, biografias, ensaios, crônicas e reportagens.",
     books: nonFictionBooks,
   },
   {
     id: "pensamento-humanidades",
     title: "Pensamento e humanidades",
     description:
-      "Filosofia, teoria, ciências humanas e outros livros de estudo.",
+      "Filosofia, teoria, pensamento social e estudos sobre história, cultura e literatura.",
     books: humanitiesBooks,
   },
 ];
@@ -47,15 +47,11 @@ export default function Home() {
 
             <div className={styles.introduction}>
               <p>
-                Estou colocando à venda uma parte dos livros da minha estante.
-                Tem ficção, não ficção e títulos sobre cinema, teatro e outras
-                artes.
+                Esses livros passaram algum tempo nas minhas estantes e agora estão prontos para continuar circulando. Tem ficção, não ficção e muito cinema, teatro, música, filosofia, arte e outras cositas más...
               </p>
 
               <p>
-                O estado de conservação e outras observações estarão indicados
-                em cada livro. Para reservar algum título, basta entrar em
-                contato comigo.
+                Todos estão em bom ou ótimo estado de conservação. Grifos, marcas ou qualquer outra particularidade aparecem nas observações. Gostou de algum? Fala comigo. Em São Paulo, combinamos a entrega em uma estação de metrô. Outros lugares, o frete fica por conta de quem comprar.
               </p>
             </div>
           </div>
@@ -100,7 +96,18 @@ export default function Home() {
         <div className={styles.container}>
           <div className={styles.contactContent}>
             <h2>Gostou de algum livro?</h2>
-            <p>Entre em contato comigo para reservar e combinar a entrega.</p>
+
+            <p>
+              Me mande um e-mail com o nome do título. Eu confirmo a disponibilidade
+              e combinamos a entrega em São Paulo ou o envio para outras cidades.
+            </p>
+
+            <a
+              className={styles.contactButton}
+              href="mailto:castelhanoc@gmail.com?subject=Interesse%20em%20um%20livro%20do%20Sebo%20do%20Caio&body=Oi%2C%20Caio!%0A%0ATenho%20interesse%20no%20livro%3A%20"
+            >
+              Enviar e-mail
+            </a>
           </div>
         </div>
       </section>
