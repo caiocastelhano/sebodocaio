@@ -222,7 +222,7 @@
   .heroImage {
     width: 140px;
     max-width: 100%;
-    justify-self: start;
+    justify-self: center;
   }
 
   .introduction {
@@ -256,5 +256,11 @@
 
   .contact {
     padding: 56px 0;
+  }
+
+  .contactButton {
+    display: flex;
+    width: fit-content;
+    margin: 28px auto 0;
   }
 }
