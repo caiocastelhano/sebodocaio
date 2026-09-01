@@ -1,69 +1,56 @@
-import Image from "next/image";
 import styles from "./page.module.css";
+
+const categories = ["Ficção", "Não ficção", "Artes"];
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.js</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main>
+      <section className={styles.hero}>
+        <div className={styles.container}>
+          <p className={styles.eyebrow}>Acervo pessoal</p>
+
+          <h1>Sebo do Caio</h1>
+
+          <div className={styles.introduction}>
+            <p>
+              Estou colocando à venda uma parte dos livros da minha estante.
+              Tem ficção, não ficção e títulos sobre cinema, teatro e outras
+              artes.
+            </p>
+
+            <p>
+              O estado de conservação e outras observações estarão indicados
+              em cada livro. Para reservar algum título, basta entrar em
+              contato comigo.
+            </p>
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <section className={styles.catalog}>
+        <div className={styles.container}>
+          {categories.map((category) => (
+            <section className={styles.category} key={category}>
+              <div className={styles.categoryHeader}>
+                <h2>{category}</h2>
+              </div>
+
+              <div className={styles.placeholder}>
+                Os livros desta categoria aparecerão aqui.
+              </div>
+            </section>
+          ))}
         </div>
-      </main>
-    </div>
+      </section>
+
+      <section className={styles.contact}>
+        <div className={styles.container}>
+          <div className={styles.contactContent}>
+            <h2>Gostou de algum livro?</h2>
+            <p>Entre em contato comigo para reservar e combinar a entrega.</p>
+          </div>
+        </div>
+      </section>
+    </main>
   );
 }
