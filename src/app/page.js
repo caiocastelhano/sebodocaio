@@ -1,24 +1,39 @@
 import BookCard from "@/components/BookCard/BookCard";
-import { artsBooks } from "@/data/books/artsBooks";
+import { artsAndLiteratureBooks } from "@/data/books/artsAndLiteratureBooks";
 import { fictionBooks } from "@/data/books/fictionBooks";
+import { humanitiesBooks } from "@/data/books/humanitiesBooks";
 import { nonFictionBooks } from "@/data/books/nonFictionBooks";
 import styles from "./page.module.css";
+import Image from "next/image";
 
 const categories = [
   {
     id: "ficcao",
     title: "Ficção",
+    description:
+      "Romances, contos, novelas e outras narrativas ficcionais.",
     books: fictionBooks,
   },
   {
     id: "nao-ficcao",
     title: "Não ficção",
+    description:
+      "Biografias, memórias, reportagens, ensaios e jornalismo literário.",
     books: nonFictionBooks,
   },
   {
-    id: "artes",
-    title: "Artes",
-    books: artsBooks,
+    id: "artes-literatura",
+    title: "Artes e literatura",
+    description:
+      "Poesia, cinema, teatro, música, artes visuais e crítica cultural.",
+    books: artsAndLiteratureBooks,
+  },
+  {
+    id: "pensamento-humanidades",
+    title: "Pensamento e humanidades",
+    description:
+      "Filosofia, teoria, ciências humanas e outros livros de estudo.",
+    books: humanitiesBooks,
   },
 ];
 
@@ -27,29 +42,40 @@ export default function Home() {
     <main>
       <section className={styles.hero}>
         <div className={styles.container}>
-          <p className={styles.eyebrow}>Acervo pessoal</p>
+          <div className={styles.heroContent}>
+            <h1>Sebo do Caio</h1>
 
-          <h1>Sebo do Caio</h1>
+            <div className={styles.introduction}>
+              <p>
+                Estou colocando à venda uma parte dos livros da minha estante.
+                Tem ficção, não ficção e títulos sobre cinema, teatro e outras
+                artes.
+              </p>
 
-          <div className={styles.introduction}>
-            <p>
-              Estou colocando à venda uma parte dos livros da minha estante.
-              Tem ficção, não ficção e títulos sobre cinema, teatro e outras
-              artes.
-            </p>
+              <p>
+                O estado de conservação e outras observações estarão indicados
+                em cada livro. Para reservar algum título, basta entrar em
+                contato comigo.
+              </p>
+            </div>
+          </div>
 
-            <p>
-              O estado de conservação e outras observações estarão indicados
-              em cada livro. Para reservar algum título, basta entrar em
-              contato comigo.
-            </p>
+          <div className={styles.heroImage}>
+            <Image
+              className={styles.heroPhoto}
+              src="/images/caio.jpg"
+              alt="Caio Castelhano"
+              fill
+              priority
+              sizes="200px"
+            />
           </div>
         </div>
       </section>
 
       <section className={styles.catalog}>
         <div className={styles.container}>
-          {categories.map(({ id, title, books }) => (
+          {categories.map(({ id, title, description, books }) => (
             <section
               className={styles.category}
               aria-labelledby={`category-${id}`}
@@ -57,6 +83,7 @@ export default function Home() {
             >
               <div className={styles.categoryHeader}>
                 <h2 id={`category-${id}`}>{title}</h2>
+                <p className={styles.categoryDescription}>{description}</p>
               </div>
 
               <div className={styles.bookList}>

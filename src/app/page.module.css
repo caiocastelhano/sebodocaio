@@ -5,7 +5,37 @@
 
 .hero {
   padding: 96px 0 80px;
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-green-medium);
+  background-color: var(--color-green-dark);
+  color: var(--color-background);
+}
+
+.hero .container {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 200px;
+  gap: clamp(48px, 7vw, 96px);
+  align-items: end;
+}
+
+.heroContent {
+  min-width: 0;
+}
+
+.heroImage {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: 200px;
+  aspect-ratio: 4 / 5;
+  justify-self: end;
+  border: 1px solid var(--color-green-medium);
+  border-radius: 4px;
+  background-color: var(--color-green-light);
+}
+
+.heroPhoto {
+  object-fit: cover;
+  object-position: center;
 }
 
 .eyebrow {
@@ -19,7 +49,7 @@
 
 .hero h1 {
   max-width: 800px;
-  color: var(--color-green-dark);
+  color: var(--color-background);
   font-size: clamp(3rem, 9vw, 7rem);
   line-height: 0.95;
   letter-spacing: -0.06em;
@@ -31,7 +61,7 @@
   gap: 48px;
   max-width: 900px;
   margin-top: 56px;
-  color: var(--color-text-muted);
+  color: var(--color-green-light);
   font-size: 1.05rem;
 }
 
@@ -44,6 +74,10 @@
 }
 
 .categoryHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
   padding-bottom: 16px;
   border-bottom: 1px solid var(--color-border);
 }
@@ -51,6 +85,13 @@
 .categoryHeader h2 {
   color: var(--color-green-dark);
   font-size: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+.categoryDescription {
+  max-width: 480px;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  text-align: right;
 }
 
 .bookList {
@@ -105,6 +146,19 @@
   font-size: 1.05rem;
 }
 
+@media (max-width: 900px) {
+  .hero .container {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+ .heroImage {
+    width: 200px;
+    max-width: 100%;
+    justify-self: start;
+  }
+}
+
 @media (max-width: 700px) {
   .container {
     width: min(100% - 32px, 1200px);
@@ -118,6 +172,17 @@
     grid-template-columns: 1fr;
     gap: 20px;
     margin-top: 40px;
+  }
+
+  .categoryHeader {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .categoryDescription {
+    max-width: none;
+    text-align: left;
   }
 
   .catalog {
