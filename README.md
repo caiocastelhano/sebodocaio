@@ -1,36 +1,146 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sebo do Caio
 
-## Getting Started
+Site para divulgação e venda de livros da minha coleção pessoal.
 
-First, run the development server:
+O acervo reúne obras de ficção, não ficção, artes, literatura, filosofia e humanidades. Cada livro apresenta título, autoria, preço, estado de conservação e disponibilidade.
+
+## Categorias
+
+| Categoria | Conteúdo |
+|---|---|
+| Ficção | Romances, contos, novelas e outras narrativas ficcionais |
+| Não ficção | Biografias, memórias, reportagens, ensaios e jornalismo literário |
+| Artes e literatura | Poesia, cinema, teatro, música, artes visuais e crítica cultural |
+| Pensamento e humanidades | Filosofia, teoria, ciências humanas e outros livros de estudo |
+
+## Tecnologias
+
+- Next.js
+- React
+- JavaScript
+- CSS Modules
+- `next/image`
+- `next/font`
+
+O projeto utiliza CSS puro, sem frameworks de estilização ou bibliotecas de componentes.
+
+## Funcionalidades
+
+- Organização dos livros por categoria
+- Cards com foto, título, autor, preço e observações
+- Indicação de disponibilidade
+- Carrosséis horizontais com CSS Scroll Snap
+- Layout responsivo
+- Otimização de imagens com Next.js
+- Fontes Space Grotesk e Inter
+- Identidade visual em tons de verde
+
+## Como executar o projeto
+
+Clone o repositório:
+
+```bash
+git clone git@github.com:caiocastelhano/sebodocaio.git
+```
+
+Entre na pasta:
+
+```bash
+cd sebodocaio
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Inicie o servidor de desenvolvimento:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000) no navegador.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Estrutura principal
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+src/
+├── app/
+│   ├── globals.css
+│   ├── layout.js
+│   ├── page.js
+│   └── page.module.css
+├── components/
+│   └── BookCard/
+│       ├── BookCard.js
+│       └── BookCard.module.css
+└── data/
+    └── books/
+        ├── artsAndLiteratureBooks.js
+        ├── fictionBooks.js
+        ├── humanitiesBooks.js
+        └── nonFictionBooks.js
 
-## Learn More
+public/
+└── images/
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Como cadastrar um livro
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Adicione o livro ao arquivo correspondente à sua categoria:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```js
+{
+  id: 2,
+  title: "Nome do livro",
+  author: "Nome do autor",
+  price: 35,
+  notes: "Bom estado de conservação.",
+  image: "/images/books/nome-da-imagem.jpg",
+  available: true,
+}
+```
 
-## Deploy on Vercel
+As imagens devem ser colocadas dentro da pasta `public/images`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Para marcar um livro como vendido, altere:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```js
+available: false
+```
+
+## Scripts
+
+```bash
+npm run dev
+```
+
+Inicia o ambiente de desenvolvimento.
+
+```bash
+npm run lint
+```
+
+Analisa o código com ESLint.
+
+```bash
+npm run build
+```
+
+Gera e valida a versão de produção.
+
+```bash
+npm run start
+```
+
+Executa localmente a versão de produção.
+
+## Status
+
+Projeto em desenvolvimento. A estrutura, a identidade visual e as categorias estão definidas. Os textos finais, as fotografias e o acervo serão adicionados nas próximas etapas.
+
+## Autor
+
+Desenvolvido por [Caio Castelhano](https://caiocastelhano.com.br).
