@@ -37,10 +37,17 @@ export default function BookCard({ book }) {
 
       <div className={styles.content}>
         <h3>{book.title}</h3>
-        <p className={styles.author}>{book.author}</p>
-        <p className={styles.price}>{formatPrice(book.price)}</p>
+        {book.author && (
+            <p className={styles.author}>{book.author}</p>
+          )}
 
-        {book.notes && <p className={styles.notes}>{book.notes}</p>}
+          {typeof book.price === "number" && (
+            <p className={styles.price}>{formatPrice(book.price)}</p>
+          )}
+
+          {book.notes && (
+            <p className={styles.notes}>{book.notes}</p>
+          )}
       </div>
     </article>
   );

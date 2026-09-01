@@ -8,6 +8,13 @@ import Image from "next/image";
 
 const categories = [
   {
+    id: "artes-literatura",
+    title: "Artes e literatura",
+    description:
+      "Poesia, cinema, teatro, música, artes visuais e crítica cultural.",
+    books: artsAndLiteratureBooks,
+  },
+  {
     id: "ficcao",
     title: "Ficção",
     description:
@@ -20,13 +27,6 @@ const categories = [
     description:
       "Biografias, memórias, reportagens, ensaios e jornalismo literário.",
     books: nonFictionBooks,
-  },
-  {
-    id: "artes-literatura",
-    title: "Artes e literatura",
-    description:
-      "Poesia, cinema, teatro, música, artes visuais e crítica cultural.",
-    books: artsAndLiteratureBooks,
   },
   {
     id: "pensamento-humanidades",
@@ -63,7 +63,7 @@ export default function Home() {
           <div className={styles.heroImage}>
             <Image
               className={styles.heroPhoto}
-              src="/images/caio.jpg"
+              src="/images/caio.jpeg"
               alt="Caio Castelhano"
               fill
               priority
