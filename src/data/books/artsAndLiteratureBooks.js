@@ -132,7 +132,7 @@ export const artsAndLiteratureBooks = [
     price: 40,
     notes: "",
     image: "/images/books/arts-and-literature/drama-burgues.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "drama-moderno",
@@ -348,7 +348,7 @@ export const artsAndLiteratureBooks = [
     price: 50,
     notes: "",
     image: "/images/books/arts-and-literature/ornamento-massa.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "pirandello",
@@ -465,6 +465,6 @@ export const artsAndLiteratureBooks = [
     price: 25,
     notes: "Em inglês.",
     image: "/images/books/arts-and-literature/writing-duras.jpeg",
-    available: true,
+    available: false,
   },
 ];
