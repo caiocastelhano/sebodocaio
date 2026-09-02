@@ -168,7 +168,7 @@ export const artsAndLiteratureBooks = [
     price: 75,
     notes: "",
     image: "/images/books/arts-and-literature/clarice-cronicas.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "debate",
