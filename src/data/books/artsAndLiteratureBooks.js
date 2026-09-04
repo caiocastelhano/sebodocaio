@@ -258,7 +258,7 @@ export const artsAndLiteratureBooks = [
     price: 40,
     notes: "",
     image: "/images/books/arts-and-literature/historia-arte.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "ivanov",
