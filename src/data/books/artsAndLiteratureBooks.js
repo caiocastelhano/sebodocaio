@@ -321,7 +321,7 @@ export const artsAndLiteratureBooks = [
     price: 200,
     notes: "Em francês.",
     image: "/images/books/arts-and-literature/melies.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "nick-cave",
@@ -330,7 +330,7 @@ export const artsAndLiteratureBooks = [
     price: 50,
     notes: "",
     image: "/images/books/arts-and-literature/nick-cave.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "on-film-making",
