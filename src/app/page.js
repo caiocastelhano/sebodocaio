@@ -1,17 +1,26 @@
 import BookCard from "@/components/BookCard/BookCard";
+import { cinemaBooks } from "@/data/books/cinemaBooks";
 import { artsAndLiteratureBooks } from "@/data/books/artsAndLiteratureBooks";
 import { fictionBooks } from "@/data/books/fictionBooks";
 import { humanitiesBooks } from "@/data/books/humanitiesBooks";
 import { nonFictionBooks } from "@/data/books/nonFictionBooks";
+import { dvds } from "@/data/books/dvds";
 import styles from "./page.module.css";
 import Image from "next/image";
 
 const categories = [
   {
+    id: "cinema",
+    title: "Cinema",
+    description:
+      "História, teoria, crítica, direção, roteiro e outros livros sobre cinema.",
+    books: cinemaBooks,
+  },
+  {
     id: "artes-literatura",
     title: "Artes e literatura",
     description:
-      "Cinema, teatro, poesia, música, artes visuais e crítica cultural.",
+      "Teatro, poesia, música, artes visuais e crítica cultural.",
     books: artsAndLiteratureBooks,
   },
   {
@@ -34,6 +43,13 @@ const categories = [
     description:
       "Filosofia, teoria, pensamento social e estudos sobre história, cultura e literatura.",
     books: humanitiesBooks,
+  },
+  {
+    id: "dvds",
+    title: "DVDs",
+    description:
+      "Filmes, séries e coleções em DVD.",
+    books: dvds,
   },
 ];
 

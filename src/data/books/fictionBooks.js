@@ -1,14 +1,5 @@
 export const fictionBooks = [
   {
-    id: "bebe-rosemary",
-    title: "O bebê de Rosemary",
-    author: "Ira Levin",
-    price: 25,
-    notes: "",
-    image: "/images/books/fiction/bebe-rosemary.jpeg",
-    available: true,
-  },
-  {
     id: "bom-jesus",
     title: "O bom Jesus e o infame Cristo",
     author: "Philip Pullman",
@@ -231,15 +222,6 @@ export const fictionBooks = [
     price: 35,
     notes: "",
     image: "/images/books/fiction/kundera-festa.jpeg",
-    available: true,
-  },
-  {
-    id: "kundera-insustentavel",
-    title: "A insustentável leveza do ser",
-    author: "Milan Kundera",
-    price: 35,
-    notes: "",
-    image: "/images/books/fiction/kundera-insustentavel.jpeg",
     available: true,
   },
   {
