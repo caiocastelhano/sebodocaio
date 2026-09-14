@@ -135,15 +135,6 @@ export const artsAndLiteratureBooks = [
     available: true,
   },
   {
-    id: "ts-eliot-poemas",
-    title: "Poemas",
-    author: "T. S. Eliot",
-    price: 60,
-    notes: "",
-    image: "/images/books/arts-and-literature/ts-eliot-poemas.jpeg",
-    available: true,
-  },
-  {
     id: "falas-curtas",
     title: "Falas curtas",
     author: "Anne Carson",
@@ -168,15 +159,6 @@ export const artsAndLiteratureBooks = [
     price: 30,
     notes: "",
     image: "/images/books/arts-and-literature/dylan-writings.jpeg",
-    available: true,
-  },
-  {
-    id: "teatro-absurdo",
-    title: "O Teatro do absurdo",
-    author: "Martin Esslin",
-    price: 40,
-    notes: "",
-    image: "/images/books/arts-and-literature/teatro-absurdo.jpeg",
     available: true,
   },
   {

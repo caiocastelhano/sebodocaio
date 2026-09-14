@@ -333,15 +333,6 @@ export const fictionBooks = [
     available: true,
   },
   {
-    id: "pediatra",
-    title: "A pediatra",
-    author: "Andréa del Fuego",
-    price: 30,
-    notes: "",
-    image: "/images/books/fiction/pediatra.jpeg",
-    available: true,
-  },
-  {
     id: "pedro-paramo",
     title: "Pedro Páramo",
     author: "Juan Rulfo",
