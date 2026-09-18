@@ -170,7 +170,7 @@ export const cinemaBooks = [
     price: 50,
     notes: "Em inglês.",
     image: "/images/books/arts-and-literature/film-book.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "david-mamet",

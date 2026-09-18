@@ -15,7 +15,7 @@ export const fictionBooks = [
     price: 15,
     notes: "",
     image: "/images/books/fiction/cem-anos-solidao.jpeg",
-    available: true,
+    available: false,
   },
     {
     id: "clarice-contos",
@@ -24,7 +24,7 @@ export const fictionBooks = [
     price: 75,
     notes: "",
     image: "/images/books/fiction/clarice-contos.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "como-falar-garotas",
@@ -231,7 +231,7 @@ export const fictionBooks = [
     price: 35,
     notes: "",
     image: "/images/books/fiction/loira-suicida.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "luxuria",
@@ -294,7 +294,7 @@ export const fictionBooks = [
     price: 30,
     notes: "",
     image: "/images/books/fiction/o-que-pertence.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "orwell-1984",
@@ -348,7 +348,7 @@ export const fictionBooks = [
     price: 40,
     notes: "",
     image: "/images/books/fiction/pynchon.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "razoes-morrer",

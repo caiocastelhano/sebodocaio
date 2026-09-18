@@ -15,7 +15,7 @@ export const artsAndLiteratureBooks = [
     price: 35,
     notes: "",
     image: "/images/books/arts-and-literature/beckett-malone.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "macbeth",
@@ -105,7 +105,7 @@ export const artsAndLiteratureBooks = [
     price: 30,
     notes: "",
     image: "/images/books/arts-and-literature/dias-bem-amado.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "dias-sucupira",
