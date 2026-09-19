@@ -206,7 +206,7 @@ export const cinemaBooks = [
     price: 30,
     notes: "",
     image: "/images/books/arts-and-literature/serguei-sentido.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "serguei-memorias",
@@ -215,7 +215,7 @@ export const cinemaBooks = [
     price: 40,
     notes: "",
     image: "/images/books/arts-and-literature/serguei-memorias.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "debate",

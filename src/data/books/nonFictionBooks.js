@@ -177,7 +177,7 @@ export const nonFictionBooks = [
     price: 25,
     notes: "",
     image: "/images/books/non-fiction/corpo-critico.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "decada-nome",

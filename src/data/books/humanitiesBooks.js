@@ -15,7 +15,7 @@ export const humanitiesBooks = [
     price: 70,
     notes: "",
     image: "/images/books/humanities/palestina.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "segundo-sexo-um",
@@ -96,6 +96,6 @@ export const humanitiesBooks = [
     price: 30,
     notes: "",
     image: "/images/books/humanities/historias-mesa.jpeg",
-    available: true,
+    available: false,
   },
 ];
