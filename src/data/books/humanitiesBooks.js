@@ -6,7 +6,7 @@ export const humanitiesBooks = [
     price: 40,
     notes: "",
     image: "/images/books/humanities/espectador-emancipado.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "palestina",

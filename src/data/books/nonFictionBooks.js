@@ -6,7 +6,7 @@ export const nonFictionBooks = [
     price: 75,
     notes: "",
     image: "/images/books/fiction/clarice-cartas.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "catalunha",

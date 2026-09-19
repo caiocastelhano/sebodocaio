@@ -375,7 +375,7 @@ export const fictionBooks = [
     price: 30,
     notes: "",
     image: "/images/books/fiction/simone-mulher-desiludida.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "tolstoi-feliciade",

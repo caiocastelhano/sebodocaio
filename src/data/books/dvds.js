@@ -6,7 +6,7 @@ export const dvds = [
     price: 240,
     notes: "",
     image: "/images/books/dvds/30-rock-completa.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "copacabana",
