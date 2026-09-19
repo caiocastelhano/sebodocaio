@@ -69,7 +69,7 @@ export const fictionBooks = [
     price: 30,
     notes: "",
     image: "/images/books/fiction/deserto-semente.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "doris-avos",
@@ -177,7 +177,7 @@ export const fictionBooks = [
     price: 30,
     notes: "",
     image: "/images/books/fiction/ian-barata.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "ian-enclausurado",
@@ -240,7 +240,7 @@ export const fictionBooks = [
     price: 35,
     notes: "",
     image: "/images/books/fiction/luxuria.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "mario-amar",
@@ -330,7 +330,7 @@ export const fictionBooks = [
     price: 30,
     notes: "",
     image: "/images/books/fiction/passagem-tensa.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "pedro-paramo",
@@ -339,7 +339,7 @@ export const fictionBooks = [
     price: 25,
     notes: "",
     image: "/images/books/fiction/pedro-paramo.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "pynchon",
