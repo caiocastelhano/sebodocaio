@@ -1,5 +1,14 @@
 export const artsAndLiteratureBooks = [
   {
+    id: "brecht-profissao-ator",
+    title: "Sobre a profissão do ator",
+    author: "Bertolt Brecht",
+    price: 60,
+    notes: "",
+    image: "/images/books/cinema/ator.jpeg",
+    available: true,
+  },
+  {
     id: "macbeth",
     title: "Macbeth",
     author: "William Shakespeare",
