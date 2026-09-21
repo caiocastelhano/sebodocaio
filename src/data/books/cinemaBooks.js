@@ -53,7 +53,7 @@ export const cinemaBooks = [
     price: 50,
     notes: "",
     image: "/images/books/cinema/cinema-vida-moderna.jpeg",
-    available: true,
+    available: false,
     },
     {
     id: "setima-arte",
