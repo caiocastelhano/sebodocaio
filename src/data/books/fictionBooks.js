@@ -42,7 +42,7 @@ export const fictionBooks = [
     price: 25,
     notes: "",
     image: "/images/books/fiction/consulta.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "coracao-trevas",
