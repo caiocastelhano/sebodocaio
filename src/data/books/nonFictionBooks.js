@@ -1,14 +1,5 @@
 export const nonFictionBooks = [
   {
-    id: "clarice-fotobiografia",
-    title: "Clarice: fotobiografia",
-    author: "Nádia Battella Gotlib",
-    price: 200,
-    notes: "",
-    image: "/images/books/non-fiction/clarice1.jpeg",
-    available: true,
-  },
-  {
     id: "faith-hope-carnage",
     title: "Faith, Hope and Carnage",
     author: "Nick Cave e Seán O'Hagan",

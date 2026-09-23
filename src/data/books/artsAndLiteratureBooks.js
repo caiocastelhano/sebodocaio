@@ -5,7 +5,7 @@ export const artsAndLiteratureBooks = [
     author: "Bertolt Brecht",
     price: 60,
     notes: "",
-    image: "/images/books/cinema/ator.jpeg",
+    image: "/images/books/arts-and-literature/ator.jpeg",
     available: true,
   },
   {
