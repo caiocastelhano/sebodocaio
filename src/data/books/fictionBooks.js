@@ -87,7 +87,7 @@ export const fictionBooks = [
     price: 30,
     notes: "",
     image: "/images/books/fiction/tolstoi-felicidade.jpeg",
-    available: true,
+    available: false,
   },
   {
     id: "tolstoi-sonata",
