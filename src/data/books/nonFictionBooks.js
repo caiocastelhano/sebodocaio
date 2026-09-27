@@ -90,15 +90,6 @@ export const nonFictionBooks = [
     available: true,
   },
   {
-    id: "latim-po",
-    title: "Latim em pó",
-    author: "Caetano Galindo",
-    price: 20,
-    notes: "",
-    image: "/images/books/non-fiction/latim-po.jpeg",
-    available: true,
-  },
-  {
     id: "comer-animais",
     title: "Comer animais",
     author: "Jonathan Safran Foer",
