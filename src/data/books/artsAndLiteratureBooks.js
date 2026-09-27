@@ -18,15 +18,6 @@ export const artsAndLiteratureBooks = [
     available: true,
   },
   {
-    id: "beckett-godot",
-    title: "Esperando Godot",
-    author: "Samuel Beckett",
-    price: 35,
-    notes: "",
-    image: "/images/books/arts-and-literature/beckett-godot.jpeg",
-    available: true,
-  },
-  {
     id: "pauls-boutique-beastie-boys",
     title: "O livro do disco: Paul’s Boutique, Beastie Boys",
     author: "Dan LeRoy",
@@ -51,15 +42,6 @@ export const artsAndLiteratureBooks = [
     price: 25,
     notes: "",
     image: "/images/books/arts-and-literature/mario-pauliceia.jpeg",
-    available: true,
-  },
-  {
-    id: "dylan-rolling",
-    title: "Like a rolling stone: Bob Dylan na encruzilhada",
-    author: "Greil Marcus",
-    price: 30,
-    notes: "",
-    image: "/images/books/arts-and-literature/dylan-rolling.jpeg",
     available: true,
   },
   {

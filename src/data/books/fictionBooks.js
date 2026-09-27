@@ -81,15 +81,6 @@ export const fictionBooks = [
     available: true,
   },
   {
-    id: "tolstoi-feliciade",
-    title: "Felicidade conjugal",
-    author: "Lev Tolstói",
-    price: 30,
-    notes: "",
-    image: "/images/books/fiction/tolstoi-felicidade.jpeg",
-    available: false,
-  },
-  {
     id: "tolstoi-sonata",
     title: "A sonata a Kreutzer",
     author: "Lev Tolstói",
