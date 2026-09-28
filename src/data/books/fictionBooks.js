@@ -279,15 +279,6 @@ export const fictionBooks = [
     available: true,
   },
   {
-    id: "olivia-guerra",
-    title: "Um prefácio para Olívia Guerra",
-    author: "Liana Ferraz",
-    price: 30,
-    notes: "",
-    image: "/images/books/fiction/olivia-guerra.jpeg",
-    available: true,
-  },
-  {
     id: "razoes-morrer",
     title: "Motivos e razões para matar e morrer",
     author: "Reginaldo Prandi",

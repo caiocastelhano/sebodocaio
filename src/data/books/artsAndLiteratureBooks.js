@@ -27,15 +27,6 @@ export const artsAndLiteratureBooks = [
     available: true,
   },
   {
-    id: "dylan-writings",
-    title: "Writings and Drawings",
-    author: "Bob Dylan",
-    price: 30,
-    notes: "",
-    image: "/images/books/arts-and-literature/dylan-writings.jpeg",
-    available: true,
-  },
-  {
     id: "mario-pauliceia",
     title: "Pauliceia desvairada",
     author: "Mário de Andrade",
