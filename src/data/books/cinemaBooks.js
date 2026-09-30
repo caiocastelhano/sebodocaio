@@ -1,14 +1,5 @@
 export const cinemaBooks = [
   {
-    id: "bazin-que-e-cinema",
-    title: "O que é o cinema?",
-    author: "André Bazin",
-    price: 75,
-    notes: "",
-    image: "/images/books/cinema/cinema.jpeg",
-    available: true,
-  },
-  {
     id: "enciclopedia-cinema-brasileiro",
     title: "Enciclopédia do cinema brasileiro",
     author: "Fernão Pessoa Ramos e Luiz Felipe Miranda (orgs.)",
