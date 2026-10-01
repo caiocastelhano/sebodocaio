@@ -54,15 +54,6 @@ export const cinemaBooks = [
     available: true,
   },
   {
-    id: "massacre",
-    title: "O massacre da serra elétrica",
-    author: "Stefan Jaworzyn",
-    price: 45,
-    notes: "Coleção Dissecando – Filmes Clássicos de Terror.",
-    image: "/images/books/arts-and-literature/massacre.jpeg",
-    available: true,
-  },
-  {
     id: "sexta-feira-13",
     title: "Sexta-feira 13: Arquivos de Crystal Lake",
     author: "David Grove",
