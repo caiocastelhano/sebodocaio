@@ -45,15 +45,6 @@ export const fictionBooks = [
     available: true,
   },
   {
-    id: "eduardo-galeano",
-    title: "O livro dos abraços",
-    author: "Eduardo Galeano",
-    price: 15,
-    notes: "",
-    image: "/images/books/fiction/eduardo-galeano.jpeg",
-    available: true,
-  },
-  {
     id: "como-falar-garotas",
     title: "Como falar com garotas em festas",
     author: "Neil Gaiman",

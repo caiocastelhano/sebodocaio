@@ -1,23 +1,5 @@
 export const humanitiesBooks = [
   {
-    id: "segundo-sexo-um",
-    title: "O segundo sexo — volume 1",
-    author: "Simone de Beauvoir",
-    price: 60,
-    notes: "",
-    image: "/images/books/humanities/segundo-sexo-um.jpeg",
-    available: true,
-  },
-  {
-    id: "segundo-sexo-dois",
-    title: "O segundo sexo — volume 2",
-    author: "Simone de Beauvoir",
-    price: 60,
-    notes: "",
-    image: "/images/books/humanities/simone-sexo-dois.jpeg",
-    available: true,
-  },
-  {
     id: "ser-essencia-ricouer",
     title: "Ser, essência e substância em Platão e Aristóteles",
     author: "Paul Ricoeur",
