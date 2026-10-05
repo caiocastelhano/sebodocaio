@@ -81,15 +81,6 @@ export const artsAndLiteratureBooks = [
     available: true,
   },
   {
-    id: "ivanov",
-    title: "Ivánov",
-    author: "Anton Tchékhov",
-    price: 25,
-    notes: "",
-    image: "/images/books/arts-and-literature/ivanov.jpeg",
-    available: true,
-  },
-  {
     id: "heracles",
     title: "Héracles",
     author: "Eurípides",

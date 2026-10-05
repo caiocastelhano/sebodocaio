@@ -45,15 +45,6 @@ export const nonFictionBooks = [
     available: true,
   },
   {
-    id: "simone-memorias",
-    title: "Memórias de uma moça bem-comportada",
-    author: "Simone de Beauvoir",
-    price: 35,
-    notes: "",
-    image: "/images/books/non-fiction/simone-memorias.jpeg",
-    available: true,
-  },
-  {
     id: "capote-camaleos",
     title: "Música para camaleões",
     author: "Truman Capote",

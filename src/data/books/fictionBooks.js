@@ -27,15 +27,6 @@ export const fictionBooks = [
     available: true,
   },
   {
-    id: "ovelhas-negras",
-    title: "Ovelhas negras",
-    author: "Caio Fernando Abreu",
-    price: 10,
-    notes: "",
-    image: "/images/books/fiction/ovelhas-negras.jpeg",
-    available: true,
-  },
-  {
     id: "mario-macunaima",
     title: "Macunaíma",
     author: "Mário de Andrade",
@@ -60,15 +51,6 @@ export const fictionBooks = [
     price: 40,
     notes: "",
     image: "/images/books/fiction/coracao-trevas.jpeg",
-    available: true,
-  },
-  {
-    id: "tolstoi-sonata",
-    title: "A sonata a Kreutzer",
-    author: "Lev Tolstói",
-    price: 30,
-    notes: "",
-    image: "/images/books/fiction/tolstoi-sonata.jpeg",
     available: true,
   },
   {
