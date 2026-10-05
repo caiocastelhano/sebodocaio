@@ -54,15 +54,6 @@ export const fictionBooks = [
     available: true,
   },
   {
-    id: "cronenberg-consumidos",
-    title: "Consumidos",
-    author: "David Cronenberg",
-    price: 30,
-    notes: "",
-    image: "/images/books/fiction/cronenberg.jpeg",
-    available: true,
-  },
-  {
     id: "coracao-trevas",
     title: "Coração das trevas",
     author: "Joseph Conrad",

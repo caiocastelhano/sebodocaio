@@ -117,15 +117,6 @@ export const artsAndLiteratureBooks = [
     available: true,
   },
   {
-    id: "drama-moderno",
-    title: "Teoria do drama moderno",
-    author: "Peter Szondi",
-    price: 40,
-    notes: "",
-    image: "/images/books/arts-and-literature/drama-moderno.jpeg",
-    available: true,
-  },
-  {
     id: "dias-santo-inquerito",
     title: "O santo inquérito",
     author: "Dias Gomes",
