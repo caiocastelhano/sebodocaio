@@ -18,6 +18,15 @@ export const nonFictionBooks = [
     available: true,
   },
   {
+    id: "cartas",
+    title: "Cartas brasileiras",
+    author: "Sérgio Rodrigues (org.)",
+    price: 60,
+    notes: "",
+    image: "/images/books/non-fiction/cartas.jpeg",
+    available: true,
+  },
+  {
     id: "faith-hope-carnage",
     title: "Faith, Hope and Carnage",
     author: "Nick Cave e Seán O'Hagan",
