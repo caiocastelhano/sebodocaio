@@ -1,5 +1,23 @@
 export const nonFictionBooks = [
   {
+    id: "clarice",
+    title: "À procura da própria coisa: um biografia de Clarice Lispector",
+    author: "Teresa Montero",
+    price: 90,
+    notes: "",
+    image: "/images/books/non-fiction/clarice.jpeg",
+    available: true,
+  },
+  {
+    id: "moser",
+    title: "Clarice,",
+    author: "Benjamin Moser",
+    price: 80,
+    notes: "",
+    image: "/images/books/non-fiction/moser.jpeg",
+    available: true,
+  },
+  {
     id: "faith-hope-carnage",
     title: "Faith, Hope and Carnage",
     author: "Nick Cave e Seán O'Hagan",
