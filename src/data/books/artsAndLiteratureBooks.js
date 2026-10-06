@@ -1,5 +1,14 @@
 export const artsAndLiteratureBooks = [
   {
+    id: "fabulas",
+    title: "Fábulas",
+    author: "Esopo",
+    price: 60,
+    notes: "",
+    image: "/images/books/arts-and-literature/fabulas.jpeg",
+    available: true,
+  },
+  {
     id: "brecht-profissao-ator",
     title: "Sobre a profissão do ator",
     author: "Bertolt Brecht",
