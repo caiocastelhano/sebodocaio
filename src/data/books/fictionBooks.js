@@ -27,15 +27,6 @@ export const fictionBooks = [
     available: true,
   },
   {
-    id: "poeta",
-    title: "Vamos comprar um poeta",
-    author: "Afonso Cruz",
-    price: 25,
-    notes: "",
-    image: "/images/books/fiction/poeta.jpeg",
-    available: true,
-  },
-  {
     id: "orwell-1984",
     title: "1984",
     author: "George Orwell",
