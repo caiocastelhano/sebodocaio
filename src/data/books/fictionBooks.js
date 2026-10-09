@@ -234,15 +234,6 @@ export const fictionBooks = [
     available: true,
   },
   {
-    id: "jamaica-kincaid",
-    title: "Agora veja então",
-    author: "Jamaica Kincaid",
-    price: 30,
-    notes: "",
-    image: "/images/books/fiction/jamaica-kincaid.jpeg",
-    available: true,
-  },
-  {
     id: "shepard",
     title: "Aqui de dentro",
     author: "Sam Shepard",

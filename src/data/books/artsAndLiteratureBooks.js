@@ -54,15 +54,6 @@ export const artsAndLiteratureBooks = [
     available: true,
   },
   {
-    id: "falas-curtas",
-    title: "Falas curtas",
-    author: "Anne Carson",
-    price: 30,
-    notes: "",
-    image: "/images/books/arts-and-literature/falas-curtas.jpeg",
-    available: true,
-  },
-  {
     id: "macbeth",
     title: "Macbeth",
     author: "William Shakespeare",
