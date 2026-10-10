@@ -90,15 +90,6 @@ export const fictionBooks = [
     available: true,
   },
   {
-    id: "kundera-festa",
-    title: "A festa da insignificância",
-    author: "Milan Kundera",
-    price: 35,
-    notes: "",
-    image: "/images/books/fiction/kundera-festa.jpeg",
-    available: true,
-  },
-  {
     id: "foer-incrivelmente",
     title: "Extremamente alto e incrivelmente perto",
     author: "Jonathan Safran Foer",
