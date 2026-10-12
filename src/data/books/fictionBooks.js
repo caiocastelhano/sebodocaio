@@ -1,23 +1,5 @@
 export const fictionBooks = [
   {
-    id: "lavoura",
-    title: "Lavoura arcaica",
-    author: "Raduan Nassar",
-    price: 45,
-    notes: "",
-    image: "/images/books/fiction/lavoura.jpeg",
-    available: true,
-  },
-  {
-    id: "colera",
-    title: "Um copo de cólera",
-    author: "Raduan Nassar",
-    price: 35,
-    notes: "",
-    image: "/images/books/fiction/colera.jpeg",
-    available: true,
-  },
-  {
     id: "meruane",
     title: "Sistema nervoso",
     author: "Lina Meruane",
@@ -150,15 +132,6 @@ export const fictionBooks = [
     price: 30,
     notes: "",
     image: "/images/books/fiction/flaubert-contos.jpeg",
-    available: true,
-  },
-  {
-    id: "doris-avos",
-    title: "As avós",
-    author: "Doris Lessing",
-    price: 30,
-    notes: "",
-    image: "/images/books/fiction/doris-avos.jpeg",
     available: true,
   },
   {
