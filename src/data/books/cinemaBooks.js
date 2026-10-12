@@ -154,15 +154,6 @@ export const cinemaBooks = [
     available: true,
   },
   {
-    id: "tudo-sobre-cinema",
-    title: "Tudo sobre cinema",
-    author: "Philip Kemp",
-    price: 65,
-    notes: "",
-    image: "/images/books/arts-and-literature/tudo-sobre-cinema.jpeg",
-    available: true,
-  },
-  {
     id: "godard-historias-cinema",
     title: "História(s) do cinema",
     author: "Jean-Luc Godard",
