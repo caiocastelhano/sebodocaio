@@ -117,15 +117,6 @@ export const artsAndLiteratureBooks = [
     available: true,
   },
   {
-    id: "dias-pagador-promessas",
-    title: "O pagador de promessas",
-    author: "Dias Gomes",
-    price: 30,
-    notes: "",
-    image: "/images/books/arts-and-literature/dias-pagador-promessas.jpeg",
-    available: true,
-  },
-  {
     id: "dias-santo-inquerito",
     title: "O santo inquérito",
     author: "Dias Gomes",

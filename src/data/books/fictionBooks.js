@@ -99,15 +99,6 @@ export const fictionBooks = [
     available: true,
   },
   {
-    id: "ian-balada",
-    title: "A balada de Adam Henry",
-    author: "Ian McEwan",
-    price: 30,
-    notes: "",
-    image: "/images/books/fiction/ian-balada.jpeg",
-    available: true,
-  },
-  {
     id: "ian-enclausurado",
     title: "Enclausurado",
     author: "Ian McEwan",
