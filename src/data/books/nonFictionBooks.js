@@ -117,15 +117,6 @@ export const nonFictionBooks = [
     available: true,
   },
   {
-    id: "capote-camaleos",
-    title: "Música para camaleões",
-    author: "Truman Capote",
-    price: 30,
-    notes: "",
-    image: "/images/books/non-fiction/capote-camaleos.jpeg",
-    available: true,
-  },
-  {
     id: "tina-fey-poderosa-chefona",
     title: "A poderosa chefona",
     author: "Tina Fey",

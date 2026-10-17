@@ -108,15 +108,6 @@ export const artsAndLiteratureBooks = [
     available: true,
   },
   {
-    id: "traquinias",
-    title: "As traquínias",
-    author: "Sófocles",
-    price: 30,
-    notes: "",
-    image: "/images/books/arts-and-literature/traquinias.jpeg",
-    available: true,
-  },
-  {
     id: "dias-santo-inquerito",
     title: "O santo inquérito",
     author: "Dias Gomes",
