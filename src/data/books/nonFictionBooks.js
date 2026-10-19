@@ -207,15 +207,6 @@ export const nonFictionBooks = [
     available: true,
   },
   {
-    id: "noemi-jaffe",
-    title: "O que os cegos estão sonhando?",
-    author: "Noemi Jaffe",
-    price: 40,
-    notes: "",
-    image: "/images/books/non-fiction/noemi-jaffe.jpeg",
-    available: true,
-  },
-  {
     id: "decada-nome",
     title: "Os fatos são subversivos: escritos políticos de uma década sem nome",
     author: "Timothy Garton Ash",
