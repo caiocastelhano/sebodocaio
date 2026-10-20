@@ -27,15 +27,6 @@ export const artsAndLiteratureBooks = [
     available: true,
   },
   {
-    id: "sabbath",
-    title: "Black Sabbath",
-    author: "Martin Popoff",
-    price: 75,
-    notes: "",
-    image: "/images/books/arts-and-literature/sabbath.jpeg",
-    available: true,
-  },
-  {
     id: "inezita",
     title: "Inezita Barroso: a história de uma brasileira",
     author: "Arley Pereira",
