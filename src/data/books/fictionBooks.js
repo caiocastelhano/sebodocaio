@@ -180,15 +180,6 @@ export const fictionBooks = [
     available: true,
   },
   {
-    id: "razoes-morrer",
-    title: "Motivos e razões para matar e morrer",
-    author: "Reginaldo Prandi",
-    price: 35,
-    notes: "",
-    image: "/images/books/fiction/razoes-morrer.jpeg",
-    available: true,
-  },
-  {
     id: "travesti",
     title: "Travesti",
     author: "Roberto Freire",
