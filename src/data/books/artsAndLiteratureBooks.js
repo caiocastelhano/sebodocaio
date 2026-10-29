@@ -18,15 +18,6 @@ export const artsAndLiteratureBooks = [
     available: true,
   },
   {
-    id: "pauls-boutique-beastie-boys",
-    title: "O livro do disco: Paul's Boutique, Beastie Boys",
-    author: "Dan LeRoy",
-    price: 30,
-    notes: "",
-    image: "/images/books/arts-and-literature/beastie.jpeg",
-    available: true,
-  },
-  {
     id: "inezita",
     title: "Inezita Barroso: a história de uma brasileira",
     author: "Arley Pereira",

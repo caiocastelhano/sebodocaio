@@ -190,15 +190,6 @@ export const cinemaBooks = [
     available: true,
   },
   {
-    id: "bazin-realismo-impossivel",
-    title: "O realismo impossível",
-    author: "André Bazin",
-    price: 75,
-    notes: "",
-    image: "/images/books/cinema/bazin.jpeg",
-    available: true,
-  },
-  {
     id: "eisenstein-reflexoes-cineasta",
     title: "Reflexões de um cineasta",
     author: "Serguei Eisenstein",
