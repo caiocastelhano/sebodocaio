@@ -162,15 +162,6 @@ export const fictionBooks = [
     available: true,
   },
   {
-    id: "mercadoria-preciosa",
-    title: "A mercadoria mais preciosa",
-    author: "Jean-Claude Grumberg",
-    price: 30,
-    notes: "",
-    image: "/images/books/fiction/mercadoria-preciosa.jpeg",
-    available: true,
-  },
-  {
     id: "shepard",
     title: "Aqui de dentro",
     author: "Sam Shepard",
