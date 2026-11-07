@@ -144,15 +144,6 @@ export const nonFictionBooks = [
     available: true,
   },
   {
-    id: "gay-voyeur",
-    title: "O voyeur",
-    author: "Gay Talese",
-    price: 40,
-    notes: "",
-    image: "/images/books/non-fiction/gay-voyeur.jpeg",
-    available: true,
-  },
-  {
     id: "capote-ensaios",
     title: "Ensaios",
     author: "Truman Capote",

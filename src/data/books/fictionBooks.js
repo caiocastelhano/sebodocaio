@@ -99,15 +99,6 @@ export const fictionBooks = [
     available: true,
   },
   {
-    id: "ian-enclausurado",
-    title: "Enclausurado",
-    author: "Ian McEwan",
-    price: 30,
-    notes: "",
-    image: "/images/books/fiction/ian-enclausurado.jpeg",
-    available: true,
-  },
-  {
     id: "fitzgerald",
     title: "As histórias de Pat Hobby",
     author: "F. Scott Fitzgerald",

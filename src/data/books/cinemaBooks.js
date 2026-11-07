@@ -18,15 +18,6 @@ export const cinemaBooks = [
     available: true,
   },
   {
-    id: "truffaut",
-    title: "Os filmes da minha vida",
-    author: "François Truffaut",
-    price: 60,
-    notes: "",
-    image: "/images/books/cinema/truffaut.jpeg",
-    available: true,
-  },
-  {
     id: "cannes",
     title: "Cidadão Cannes",
     author: "Gilles Jacob",
@@ -241,15 +232,6 @@ export const cinemaBooks = [
     price: 50,
     notes: "",
     image: "/images/books/cinema/setima-arte.jpeg",
-    available: true,
-  },
-  {
-    id: "eisenstein-construtivismo",
-    title: "Eisenstein e o construtivismo russo",
-    author: "François Albera",
-    price: 50,
-    notes: "",
-    image: "/images/books/cinema/eisenstein-construtivismo.jpeg",
     available: true,
   },
   {
