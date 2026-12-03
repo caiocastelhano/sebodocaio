@@ -93,7 +93,7 @@ export const fictionBooks = [
     id: "foer-aqui-estou",
     title: "Aqui estou",
     author: "Jonathan Safran Foer",
-    price: 30,
+    price: 40,
     notes: "",
     image: "/images/books/fiction/foer-aqui-estou.jpeg",
     available: true,

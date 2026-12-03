@@ -3,7 +3,7 @@ export const dvds = [
     id: "copacabana",
     title: "Copacabana",
     author: "Marc Fitoussi",
-    price: 25,
+    price: 20,
     notes: "",
     image: "/images/books/dvds/copacabana.jpeg",
     available: true,

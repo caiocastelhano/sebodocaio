@@ -48,7 +48,7 @@ export const artsAndLiteratureBooks = [
     id: "maquina-magritte",
     title: "La máquina Magritte",
     author: "Guillermo Solana (org.)",
-    price: 120,
+    price: 100,
     notes: "Em espanhol.",
     image: "/images/books/arts-and-literature/maquina-magritte.jpeg",
     available: true,
